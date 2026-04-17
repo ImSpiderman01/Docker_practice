@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  user-service:
+    build: ./User_service
+    ports:
+      - "3000:3000"
+    
+  product-service:
+    build: ./Product_service
+    ports:
+      - "3001:3001"
+
+  gateway-service:
+    build: ./Gateway_service
+    ports: 
+      - "3003:3003"
+    depends_on:
+      - user-service
+      - product-service

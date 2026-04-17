@@ -1,0 +1,15 @@
+# Local .terraform folder (contains the downloaded providers)
+.terraform/
+
+# Terraform state files (these contain your infrastructure's "secrets")
+*.tfstate
+*.tfstate.*
+
+# The file we just created with your specific values
+terraform.tfvars
+
+# Any log files
+*.log
+
+# Crash recovery files
+*.tfplan
